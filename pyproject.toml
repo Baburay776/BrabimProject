@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hiretrue"
+version = "0.1.0"
+description = "Verify overseas job offers and detect contract substitution"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = ["cryptography>=44"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["hiretrue"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

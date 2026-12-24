@@ -1,0 +1,33 @@
+# Private keys must never be committed, even encrypted ones
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Data made by the CLI
+*.crt
+*.crl
+*.pub
+*.enc
+/data/
+/trust/
+/ca/
+/record/
+*.tmp
+
+# Virtual environments and Python leftovers
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
